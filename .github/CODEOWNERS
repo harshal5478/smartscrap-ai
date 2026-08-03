@@ -1,0 +1,16 @@
+# Default owners for everything (fill in real GitHub usernames/teams)
+*                       @smartscrap/maintainers
+
+# Backend modules
+/backend/               @smartscrap/backend
+/backend/src/auctions/  @smartscrap/backend-realtime
+/backend/src/tenders/   @smartscrap/backend
+/backend/prisma/        @smartscrap/backend
+
+# Frontend
+/frontend/              @smartscrap/frontend
+
+# Infra / pipeline
+/.github/               @smartscrap/devops
+/docker-compose.yml     @smartscrap/devops
+/docs/ci-cd.md          @smartscrap/devops
